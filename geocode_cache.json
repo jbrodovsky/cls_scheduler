@@ -1,0 +1,38 @@
+{
+  "9000 Parkview Drive, Haverford PA": {
+    "lat": 39.993252,
+    "lon": -75.3438752
+  },
+  "831 South Valley Forge Road, Devon, PA 19347": {
+    "lat": 40.0446606,
+    "lon": -75.417097
+  },
+  "49 W Leamy Ave, Springfield, PA 19074": {
+    "lat": 39.9282474,
+    "lon": -75.33953
+  },
+  "Swarthmore, PA": {
+    "lat": 39.9020565,
+    "lon": -75.3499124
+  },
+  "227 S Sproul Rd, Broomall, PA 19008": {
+    "lat": 39.9748694,
+    "lon": -75.3634863
+  },
+  "1165 Big Elk Mall, Elkton, MD 21921": {
+    "lat": 39.5994861,
+    "lon": -75.8242214
+  },
+  "1601 N Providence Rd, Media, PA 19063": {
+    "lat": 39.9278614,
+    "lon": -75.3864292
+  },
+  "100 W 9th St, Chester, PA 19013": {
+    "lat": 39.8512704,
+    "lon": -75.3644617
+  },
+  "226 Highland Rd, Atglen, PA 19310": {
+    "lat": 39.928063,
+    "lon": -75.9449969
+  }
+}

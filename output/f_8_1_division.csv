@@ -1,0 +1,4 @@
+team_id,team_name,club_name,location,gender,age,tier,division_subgroup,latitude,longitude,seed
+U8_F_TIER1_001,Black Dtown '18 (G),FC DELCO,"725 Conshohocken Rd, Conshohocken, PA 19428",f,8,1,,,,
+U8_F_TIER1_006,Rose Tree Red Foxes,Rose Tree SC,"Media, PA",f,8,1,,,,
+U8_F_TIER1_008,Sporting PA 2018G Black,Sporting Athletic Club PA,"Chester, PA",f,8,1,,,,
